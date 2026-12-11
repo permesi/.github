@@ -50,7 +50,6 @@ encryption, and database credentials.
 | 📦 **[permesi/permesi](https://github.com/permesi/permesi)** | Source code, architecture, and a local quickstart |
 | ⎈ **[permesi/permesi-helm](https://github.com/permesi/permesi-helm)** | Helm charts for deploying to Kubernetes |
 | 📖 **[API documentation](https://permesi.github.io/permesi/)** | Reference for the HTTP API |
-| 🗺️ **[Roadmap](https://github.com/permesi/permesi/blob/main/TODO.md)** | What's planned next |
 
 ## Contributing
 
