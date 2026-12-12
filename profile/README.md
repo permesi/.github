@@ -7,9 +7,11 @@
 </p>
 
 <p align="center">
+  <a href="https://permesi.com/"><strong>Website &amp; docs</strong></a> ·
+  <a href="https://permesi.dev/"><strong>Live demo</strong></a> ·
+  <a href="https://permesi.github.io/permesi/">API reference</a> ·
   <a href="https://github.com/permesi/permesi">Source</a> ·
-  <a href="https://permesi.github.io/permesi/">API docs</a> ·
-  <a href="https://github.com/permesi/permesi/blob/main/TODO.md">Roadmap</a> ·
+  <a href="https://github.com/permesi/permesi/issues/22">Roadmap</a> ·
   <a href="https://github.com/permesi/permesi-helm">Helm charts</a>
 </p>
 
