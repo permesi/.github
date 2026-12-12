@@ -11,7 +11,6 @@
   <a href="https://permesi.dev/"><strong>Live demo</strong></a> ·
   <a href="https://permesi.github.io/permesi/">API reference</a> ·
   <a href="https://github.com/permesi/permesi">Source</a> ·
-  <a href="https://github.com/permesi/permesi/issues/22">Roadmap</a> ·
   <a href="https://github.com/permesi/permesi-helm">Helm charts</a>
 </p>
 
@@ -49,6 +48,8 @@ encryption, and database credentials.
 
 | | |
 | --- | --- |
+| 🌐 **[Website & docs](https://permesi.com/)** | Project overview, guides, and getting started |
+| 🚀 **[Live demo](https://permesi.dev/)** | Explore the hosted Permesi console |
 | 📦 **[permesi/permesi](https://github.com/permesi/permesi)** | Source code, architecture, and a local quickstart |
 | ⎈ **[permesi/permesi-helm](https://github.com/permesi/permesi-helm)** | Helm charts for deploying to Kubernetes |
 | 📖 **[API documentation](https://permesi.github.io/permesi/)** | Reference for the HTTP API |
