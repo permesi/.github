@@ -52,7 +52,7 @@ encryption, and database credentials.
 | 🚀 **[Live demo](https://permesi.dev/)** | Explore the hosted Permesi console |
 | 📦 **[permesi/permesi](https://github.com/permesi/permesi)** | Source code, architecture, and a local quickstart |
 | ⎈ **[permesi/permesi-helm](https://github.com/permesi/permesi-helm)** | Helm charts for deploying to Kubernetes |
-| 📖 **[API documentation](https://permesi.github.io/permesi/)** | Reference for the HTTP API |
+| 📖 **[API reference](https://permesi.github.io/permesi/)** | Reference for the HTTP API |
 
 ## Contributing
 
