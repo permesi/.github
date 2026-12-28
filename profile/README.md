@@ -2,11 +2,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="logo-light.svg">
-    <img src="logo-light.svg" alt="Permesi" width="72">
+    <img src="logo-light.svg" alt="Permesi" width="420">
   </picture>
 </p>
-
-<h1 align="center">Permesi</h1>
 
 <p align="center">
   <strong>Your identity, everywhere.</strong><br>
